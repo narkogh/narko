@@ -1,6 +1,13 @@
 {
   "youtube": [
     {
+      "id": "vLE0yi3KqQc",
+      "title": "Layers of Fear (2016) - EP.1",
+      "date": "2026-12-13T23:12:47+00:00",
+      "thumb": "https://i.ytimg.com/vi/vLE0yi3KqQc/mqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=vLE0yi3KqQc"
+    },
+    {
       "id": "1I_VJ562aDo",
       "title": "007 First Light - FIN",
       "date": "2026-11-09T22:18:13+00:00",
@@ -20,15 +27,8 @@
       "date": "2026-11-07T11:22:18+00:00",
       "thumb": "https://i.ytimg.com/vi/FlFm2Xb4SRU/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=FlFm2Xb4SRU"
-    },
-    {
-      "id": "8e_y8mcV18c",
-      "title": "007 First Light - EP.3",
-      "date": "2026-11-06T15:35:24+00:00",
-      "thumb": "https://i.ytimg.com/vi/8e_y8mcV18c/mqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=8e_y8mcV18c"
     }
   ],
   "twitch": [],
-  "updated": "2026-11-14T16:09:58Z"
+  "updated": "2026-12-14T00:49:17Z"
 }
