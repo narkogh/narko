@@ -1,6 +1,13 @@
 {
   "youtube": [
     {
+      "id": "-5GUi-5mewg",
+      "title": "Grand Theft Auto VI - Session 1",
+      "date": "2026-12-14T08:27:18+00:00",
+      "thumb": "https://i.ytimg.com/vi/-5GUi-5mewg/mqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=-5GUi-5mewg"
+    },
+    {
       "id": "vLE0yi3KqQc",
       "title": "Layers of Fear (2016) - EP.1",
       "date": "2026-12-13T23:12:47+00:00",
@@ -20,15 +27,8 @@
       "date": "2026-11-08T08:59:39+00:00",
       "thumb": "https://i.ytimg.com/vi/8_kyM6dOGwQ/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=8_kyM6dOGwQ"
-    },
-    {
-      "id": "FlFm2Xb4SRU",
-      "title": "007 First Light - EP.4",
-      "date": "2026-11-07T11:22:18+00:00",
-      "thumb": "https://i.ytimg.com/vi/FlFm2Xb4SRU/mqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=FlFm2Xb4SRU"
     }
   ],
   "twitch": [],
-  "updated": "2026-12-14T00:49:17Z"
+  "updated": "2026-12-14T18:59:53Z"
 }
