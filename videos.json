@@ -1,6 +1,13 @@
 {
   "youtube": [
     {
+      "id": "3r1QVMw8Mf4",
+      "title": "Star Wars Outlaws - EP.1",
+      "date": "2026-12-16T20:12:37+00:00",
+      "thumb": "https://i.ytimg.com/vi/3r1QVMw8Mf4/mqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=3r1QVMw8Mf4"
+    },
+    {
       "id": "IbvnDjfC4Ak",
       "title": "Layers of Fear (2016) - FIN",
       "date": "2026-12-15T09:05:45+00:00",
@@ -20,15 +27,8 @@
       "date": "2026-12-13T23:12:47+00:00",
       "thumb": "https://i.ytimg.com/vi/vLE0yi3KqQc/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=vLE0yi3KqQc"
-    },
-    {
-      "id": "1I_VJ562aDo",
-      "title": "007 First Light - FIN",
-      "date": "2026-11-09T22:18:13+00:00",
-      "thumb": "https://i.ytimg.com/vi/1I_VJ562aDo/mqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=1I_VJ562aDo"
     }
   ],
   "twitch": [],
-  "updated": "2026-12-15T15:23:25Z"
+  "updated": "2026-12-17T01:46:05Z"
 }
