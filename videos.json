@@ -1,34 +1,34 @@
 {
   "youtube": [
     {
+      "id": "TeonYJ3aSO8",
+      "title": "Grand Theft Auto VI - Session 2",
+      "date": "2026-12-19T08:15:06+00:00",
+      "thumb": "https://i.ytimg.com/vi/TeonYJ3aSO8/mqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=TeonYJ3aSO8"
+    },
+    {
+      "id": "7MFLI6QMVZo",
+      "title": "Star Wars Outlaws - EP.3",
+      "date": "2026-12-19T08:14:38+00:00",
+      "thumb": "https://i.ytimg.com/vi/7MFLI6QMVZo/mqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=7MFLI6QMVZo"
+    },
+    {
+      "id": "3M_UjdflqsM",
+      "title": "Star Wars Outlaws - EP.2",
+      "date": "2026-12-19T08:12:39+00:00",
+      "thumb": "https://i.ytimg.com/vi/3M_UjdflqsM/mqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=3M_UjdflqsM"
+    },
+    {
       "id": "3r1QVMw8Mf4",
       "title": "Star Wars Outlaws - EP.1",
       "date": "2026-12-16T20:12:37+00:00",
       "thumb": "https://i.ytimg.com/vi/3r1QVMw8Mf4/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=3r1QVMw8Mf4"
-    },
-    {
-      "id": "IbvnDjfC4Ak",
-      "title": "Layers of Fear (2016) - FIN",
-      "date": "2026-12-15T09:05:45+00:00",
-      "thumb": "https://i.ytimg.com/vi/IbvnDjfC4Ak/mqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=IbvnDjfC4Ak"
-    },
-    {
-      "id": "-5GUi-5mewg",
-      "title": "Grand Theft Auto VI - Session 1",
-      "date": "2026-12-14T08:27:18+00:00",
-      "thumb": "https://i.ytimg.com/vi/-5GUi-5mewg/mqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=-5GUi-5mewg"
-    },
-    {
-      "id": "vLE0yi3KqQc",
-      "title": "Layers of Fear (2016) - EP.1",
-      "date": "2026-12-13T23:12:47+00:00",
-      "thumb": "https://i.ytimg.com/vi/vLE0yi3KqQc/mqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=vLE0yi3KqQc"
     }
   ],
   "twitch": [],
-  "updated": "2026-12-17T01:46:05Z"
+  "updated": "2026-12-19T09:04:44Z"
 }
