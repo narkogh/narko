@@ -1,6 +1,13 @@
 {
   "youtube": [
     {
+      "id": "2NQjjvGs4S8",
+      "title": "Star Wars Outlaws - EP.6",
+      "date": "2026-12-23T19:50:54+00:00",
+      "thumb": "https://i.ytimg.com/vi/2NQjjvGs4S8/mqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=2NQjjvGs4S8"
+    },
+    {
       "id": "sTmPK0F9g4M",
       "title": "Star Wars Outlaws - EP.5",
       "date": "2026-12-21T08:14:32+00:00",
@@ -20,15 +27,8 @@
       "date": "2026-12-19T08:15:06+00:00",
       "thumb": "https://i.ytimg.com/vi/TeonYJ3aSO8/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=TeonYJ3aSO8"
-    },
-    {
-      "id": "7MFLI6QMVZo",
-      "title": "Star Wars Outlaws - EP.3",
-      "date": "2026-12-19T08:14:38+00:00",
-      "thumb": "https://i.ytimg.com/vi/7MFLI6QMVZo/mqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=7MFLI6QMVZo"
     }
   ],
   "twitch": [],
-  "updated": "2026-12-21T15:00:02Z"
+  "updated": "2026-12-23T20:38:35Z"
 }
