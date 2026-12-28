@@ -8,13 +8,6 @@
       "url": "https://www.youtube.com/watch?v=Jls4Sw6Bhtk"
     },
     {
-      "id": "70hu2e-61xg",
-      "title": "Retro PS1",
-      "date": "2026-12-27T14:16:43+00:00",
-      "thumb": "https://i.ytimg.com/vi/70hu2e-61xg/mqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=70hu2e-61xg"
-    },
-    {
       "id": "eHC1K6l458k",
       "title": "Dune Awakening - Session 4",
       "date": "2026-12-26T23:31:36+00:00",
@@ -27,8 +20,15 @@
       "date": "2026-12-26T16:46:56+00:00",
       "thumb": "https://i.ytimg.com/vi/ecYb1CI-o4w/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=ecYb1CI-o4w"
+    },
+    {
+      "id": "xresbmnaPg8",
+      "title": "Dune Awakening - Session 2",
+      "date": "2026-12-25T09:01:58+00:00",
+      "thumb": "https://i.ytimg.com/vi/xresbmnaPg8/mqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=xresbmnaPg8"
     }
   ],
   "twitch": [],
-  "updated": "2026-12-27T19:41:07Z"
+  "updated": "2026-12-28T00:59:56Z"
 }
