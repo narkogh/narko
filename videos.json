@@ -1,34 +1,34 @@
 {
   "youtube": [
     {
+      "id": "D6dIqpQv7yw",
+      "title": "Dune Awakening - Session 6",
+      "date": "2026-12-28T20:27:47+00:00",
+      "thumb": "https://i.ytimg.com/vi/D6dIqpQv7yw/mqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=D6dIqpQv7yw"
+    },
+    {
+      "id": "zqEra5B_62o",
+      "title": "Retro Narko - Session 1",
+      "date": "2026-12-28T20:22:22+00:00",
+      "thumb": "https://i.ytimg.com/vi/zqEra5B_62o/mqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=zqEra5B_62o"
+    },
+    {
+      "id": "GD_i3N3XeeM",
+      "title": "Découverte SNIPER ELITE V2",
+      "date": "2026-12-28T13:15:00+00:00",
+      "thumb": "https://i.ytimg.com/vi/GD_i3N3XeeM/mqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=GD_i3N3XeeM"
+    },
+    {
       "id": "Jls4Sw6Bhtk",
       "title": "Dune Awakening - Session 5",
       "date": "2026-12-27T17:09:48+00:00",
       "thumb": "https://i.ytimg.com/vi/Jls4Sw6Bhtk/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=Jls4Sw6Bhtk"
-    },
-    {
-      "id": "eHC1K6l458k",
-      "title": "Dune Awakening - Session 4",
-      "date": "2026-12-26T23:31:36+00:00",
-      "thumb": "https://i.ytimg.com/vi/eHC1K6l458k/mqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=eHC1K6l458k"
-    },
-    {
-      "id": "ecYb1CI-o4w",
-      "title": "Dune Awakening - Session 3",
-      "date": "2026-12-26T16:46:56+00:00",
-      "thumb": "https://i.ytimg.com/vi/ecYb1CI-o4w/mqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=ecYb1CI-o4w"
-    },
-    {
-      "id": "xresbmnaPg8",
-      "title": "Dune Awakening - Session 2",
-      "date": "2026-12-25T09:01:58+00:00",
-      "thumb": "https://i.ytimg.com/vi/xresbmnaPg8/mqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=xresbmnaPg8"
     }
   ],
   "twitch": [],
-  "updated": "2026-12-28T00:59:56Z"
+  "updated": "2026-12-28T22:21:55Z"
 }
