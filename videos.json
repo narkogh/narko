@@ -1,6 +1,13 @@
 {
   "youtube": [
     {
+      "id": "KgPFIuSQ1n8",
+      "title": "CONTROL Resonant 6 - Ep.1",
+      "date": "2027-01-02T09:52:59+00:00",
+      "thumb": "https://i.ytimg.com/vi/KgPFIuSQ1n8/mqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=KgPFIuSQ1n8"
+    },
+    {
       "id": "H6gMaozh4P4",
       "title": "Harry Potter et la chambre des secrets - Playstation 1 - FULL GAME",
       "date": "2026-12-31T13:22:15+00:00",
@@ -20,15 +27,8 @@
       "date": "2026-12-28T20:27:47+00:00",
       "thumb": "https://i.ytimg.com/vi/D6dIqpQv7yw/mqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=D6dIqpQv7yw"
-    },
-    {
-      "id": "zqEra5B_62o",
-      "title": "Retro Narko - Session 1",
-      "date": "2026-12-28T20:22:22+00:00",
-      "thumb": "https://i.ytimg.com/vi/zqEra5B_62o/mqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=zqEra5B_62o"
     }
   ],
   "twitch": [],
-  "updated": "2026-12-31T19:47:33Z"
+  "updated": "2027-01-02T10:13:31Z"
 }
